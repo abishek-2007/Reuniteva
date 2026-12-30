@@ -5,28 +5,71 @@ import '../models/reunion_item.dart';
 class ReunionService {
   const ReunionService();
 
+  static const List<String> categories = [
+    'All',
+    'People',
+    'Items',
+    'Pets',
+    'Community',
+  ];
+
   Future<List<ReunionItem>> fetchItems() async {
     return const [
       ReunionItem(
         id: '1',
-        title: 'Welcome to Reuniteva',
-        subtitle: 'Your project is configured for responsive Android layouts.',
-        category: 'Overview',
-        isResolved: true,
+        title: 'Blue Leather Backpack',
+        subtitle: 'Found near the main transit hub entrance with a silver keychain.',
+        category: 'Items',
+        location: 'Central Station',
+        timeAgo: '15m ago',
+        isResolved: false,
+        isUrgent: true,
       ),
       ReunionItem(
         id: '2',
-        title: 'Modular Architecture',
-        subtitle: 'Screens, widgets, models, services, assets, and themes are separated.',
-        category: 'Structure',
-        isResolved: true,
+        title: 'Golden Retriever "Milo"',
+        subtitle: 'Friendly dog wearing a navy collar spotted near the park lake.',
+        category: 'Pets',
+        location: 'City Botanical Park',
+        timeAgo: '1h ago',
+        isResolved: false,
       ),
       ReunionItem(
         id: '3',
-        title: 'Adaptive Breakpoints',
-        subtitle: 'Automatically switches between phone list and tablet grid views.',
-        category: 'Android UI',
+        title: 'Community Help Desk Live',
+        subtitle: 'Volunteers are active this weekend to coordinate verified handovers.',
+        category: 'Community',
+        location: 'Downtown Plaza',
+        timeAgo: '3h ago',
         isResolved: true,
+      ),
+      ReunionItem(
+        id: '4',
+        title: 'Reunited: Elderly Visitor',
+        subtitle: 'Safely reunited with family members through neighborhood alerts.',
+        category: 'People',
+        location: 'North Market Rd',
+        timeAgo: '5h ago',
+        isResolved: true,
+      ),
+      ReunionItem(
+        id: '5',
+        title: 'Silver Prescription Glasses',
+        subtitle: 'Left inside a dark hard case on the second-floor reading table.',
+        category: 'Items',
+        location: 'Public Library',
+        timeAgo: '8h ago',
+        isResolved: false,
+      ),
+      ReunionItem(
+        id: '6',
+        title: 'Missing Tabby Cat "Luna"',
+        subtitle: 'Responds to her name; last seen around Maple Street gardens.',
+        category: 'Pets',
+        location: 'Maple Street',
+        timeAgo: '1d ago',
+        isResolved: false,
+        isUrgent: true,
       ),
     ];
   }
